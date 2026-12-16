@@ -1,0 +1,5 @@
+scratch/
+*.png
+prof_*/
+.DS_Store
+Thumbs.db
